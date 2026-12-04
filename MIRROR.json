@@ -1,0 +1,15 @@
+{
+  "snapshot": "20261204T214957Z",
+  "channel": "model-query",
+  "mirrored_at": "2026-12-04T22:01:55+00:00",
+  "files": 2,
+  "bytes": 93573422,
+  "blob": "model-query.tar.gz.gpg",
+  "blob_sha256": "b86734b4b52ae9a136eaa84ad575e14d4e155e4fe8ccef810438e2f47a98d8f7",
+  "listing_sha256": "8cb604f53ac1f8f65d9c1ad010c70a5e6b81ab6e0857ddd4c47509c6a08bbdc6",
+  "listing_format": "sha256 of sorted `rclone lsf -R --format pst` (path, size, modtime)",
+  "cipher": "gpg symmetric AES256, s2k SHA512",
+  "key": "store context-mirror/model-query-key.json",
+  "index": "INDEX.md and MANIFEST.sha256 inside the archive",
+  "relay_run": "47434150168-1"
+}
