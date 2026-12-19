@@ -1,0 +1,15 @@
+{
+  "snapshot": "49dec28c495e3b5a",
+  "channel": "repo",
+  "commit": "01642d9e1e28721619f7d60459587ee94c49a885",
+  "mirrored_at": "2026-12-19T06:38:11+00:00",
+  "files": 10293,
+  "bytes": 72773614,
+  "blob": "repo.tar.gz.gpg",
+  "blob_sha256": "4bc261c769df556a0a38134e077d13a77ae1733fa0522c2c6924ea68e27489f1",
+  "listing_format": "none: currency is the repo digest in `snapshot`, from tools/repo_manifest.py --digest",
+  "cipher": "gpg symmetric AES256, s2k SHA512",
+  "key": "store context-mirror/repo-key.json",
+  "index": "MANIFEST.sha256 inside the archive; verify with python3 tools/repo_manifest.py --verify",
+  "relay_run": "50455330568-1"
+}
